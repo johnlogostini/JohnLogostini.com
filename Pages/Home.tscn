@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://dcspe4lo04ovt"]
+
+[ext_resource type="Script" uid="uid://ckdfvwbwnjfxe" path="res://Pages/Home.gd" id="1_wo8mv"]
+[ext_resource type="Texture2D" uid="uid://gshtrbu70s4g" path="res://Interface/Images/Godot_RTX/Godot_RTX_TEMP.jpg" id="1_yq31w"]
+[ext_resource type="Texture2D" uid="uid://cu3fumh12gnjo" path="res://Interface/Images/NextGen_Settings/NextGen_Settings_TEMP.jpg" id="2_7b6qy"]
+[ext_resource type="Texture2D" uid="uid://cr6igm4gv0v2n" path="res://Interface/Images/Surfaces/Surfaces_TEMP.jpg" id="3_7b6qy"]
+
+[node name="Home" type="Control" unique_id=370015416]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wo8mv")
+
+[node name="Home Tabs" type="TabBar" parent="." unique_id=757581264]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Tab Container" type="TabContainer" parent="Home Tabs" unique_id=1585108849]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 2
+tab_0/title = "Godot RTX"
+tab_1/title = "NextGen Settings"
+tab_2/title = "Surfaces"
+
+[node name="Godot RTX Screenshot" type="TextureRect" parent="Home Tabs/Tab Container" unique_id=1051539616]
+visible = false
+layout_mode = 2
+texture = ExtResource("1_yq31w")
+expand_mode = 1
+stretch_mode = 6
+metadata/_tab_index = 0
+metadata/_tab_name = "Godot RTX"
+
+[node name="Godot RTX Link" type="LinkButton" parent="Home Tabs/Tab Container/Godot RTX Screenshot" unique_id=1119597412]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -367.0
+offset_bottom = 69.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 50
+text = "Download Now"
+underline = 1
+uri = "https://johnlogostini.itch.io/godot-rtx"
+
+[node name="NextGen Settings Screenshot" type="TextureRect" parent="Home Tabs/Tab Container" unique_id=1786344698]
+visible = false
+layout_mode = 2
+texture = ExtResource("2_7b6qy")
+expand_mode = 1
+stretch_mode = 6
+metadata/_tab_index = 1
+metadata/_tab_name = "NextGen Settings"
+
+[node name="NextGen Settings Link" type="LinkButton" parent="Home Tabs/Tab Container/NextGen Settings Screenshot" unique_id=1980082398]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -214.0
+offset_bottom = 69.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 50
+text = "Buy Now"
+underline = 1
+uri = "https://fab.com/s/15544c33caec"
+
+[node name="Surfaces Screenshot" type="TextureRect" parent="Home Tabs/Tab Container" unique_id=1862553062]
+layout_mode = 2
+texture = ExtResource("3_7b6qy")
+expand_mode = 1
+stretch_mode = 6
+metadata/_tab_index = 2
+metadata/_tab_name = "Surfaces"
+
+[node name="Surfaces Link" type="LinkButton" parent="Home Tabs/Tab Container/Surfaces Screenshot" unique_id=127376649]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -214.0
+offset_bottom = 69.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 50
+text = "Buy Now"
+underline = 1
+uri = "https://www.fab.com/sellers/JohnLogostini?listing_types=material"
