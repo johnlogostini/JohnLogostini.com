@@ -16,7 +16,7 @@ run/main_scene="uid://dcspe4lo04ovt"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="JohnLogostini/JohnLogostini.com"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://Icons/Project.svg"
 
 [display]
 
