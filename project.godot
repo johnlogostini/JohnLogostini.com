@@ -10,8 +10,8 @@ config_version=5
 
 [application]
 
-config/name="JohnLogostini.com"
 run/main_scene="uid://yuhqmq85p4v8"
+config/name="JohnLogostini"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
